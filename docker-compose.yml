@@ -1,15 +1,24 @@
 services:
-  dhcp-server:
+  server:
     build: server
     cap_add:
       - NET_ADMIN
       - NET_RAW
 
-  dhcp-client:
-    build: client
+  fake-client:
+    build: fake-client
     cap_add:
       - NET_ADMIN
       - NET_RAW
     depends_on:
-      - dhcp-server
-    scale: 50
+      - server
+    scale: 20
+
+  regular-client:
+    build: regular-client
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    depends_on:
+      - server
+    scale: 20

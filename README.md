@@ -4,7 +4,7 @@
 
 - starts a dnsmasq server like described in https://lists.thekelleys.org.uk/pipermail/dnsmasq-discuss/2025q3/018292.html
 - starts a bunch of fake clients that send an invalid `REQUEST`, expect a `NAK`, and then send a `DISCOVER`, hoping to get a wrong IP in the `OFFER`.
-
+- starts a lot of regular (`udhcpc`) clients too
 
 ## How to run
 
