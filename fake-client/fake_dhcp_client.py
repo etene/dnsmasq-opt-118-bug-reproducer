@@ -18,6 +18,7 @@ PARAMETERS: Iterable[enums.dhcp.Option] = (
     enums.dhcp.Option.LEASE_TIME,
     enums.dhcp.Option.RENEWAL_TIME,
     enums.dhcp.Option.REBINDING_TIME,
+    enums.dhcp.Option.SUBNET_SELECTION,
 )
 
 
@@ -49,6 +50,7 @@ def spurious_request() -> messages.SentDHCPMessage:
 async def send_and_recv(sock: AsyncDHCP4Socket, to_send: messages.SentDHCPMessage, expect: enums.dhcp.MessageType) -> messages.ReceivedDHCPMessage:
     """Send a message, wait for its response, and return it."""
     xid = to_send.dhcp['xid'] = randint(0xFF, 0xFFFFFFFF)
+    to_send.dhcp["options"]["subnet_selection"] = "10.0.0.0"
     print("->", to_send)
     await sock.put(to_send)
     while True:
