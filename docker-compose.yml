@@ -12,13 +12,3 @@ services:
       - NET_RAW
     depends_on:
       - server
-    scale: 1
-
-  # regular-client:
-  #   build: regular-client
-  #   cap_add:
-  #     - NET_ADMIN
-  #     - NET_RAW
-  #   depends_on:
-  #     - server
-  #   scale: 20
