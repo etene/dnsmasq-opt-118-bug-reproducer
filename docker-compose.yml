@@ -1,14 +1,18 @@
 services:
   server:
+    container_name: dnsmasq
     build: server
     cap_add:
       - NET_ADMIN
       - NET_RAW
 
   fake-client:
+    container_name: client
     build: fake-client
     cap_add:
       - NET_ADMIN
       - NET_RAW
     depends_on:
       - server
+    volumes:
+      - ./pcaps:/tmp/pcaps/
