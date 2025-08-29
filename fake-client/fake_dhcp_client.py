@@ -51,7 +51,7 @@ async def get_offer(
         discover.dhcp["options"]["subnet_selection"] = str(subnet_selection)
     offer = await send_and_recv(sock, to_send=discover, expect=enums.dhcp.MessageType.OFFER)
     offered_ip = IPv4Address(offer.dhcp["yiaddr"])
-    print(f"Got", offered_ip)
+    print(f"Got {offered_ip}")
     return offered_ip
 
 
@@ -106,7 +106,7 @@ async def main():
         # We assume dnsmasq's internal state has been corrupted by the previous request
         # and it will offer us an IP on the range that's configured on an inexistant interface.
         # Testing shows that the aforementioned range also has to be first in its config file.
-        print(f"Sending a regular DISCOVER again to check dnsmasq internal state's has been messed up by the last one")
+        print("Sending a regular DISCOVER again to check dnsmasq internal state's has been messed up by the last one")
         third_offered_ip = await get_offer(sock=sock, subnet_selection=None)
         if third_offered_ip in correct_subnet:
             print(f"dnsmasq offered us an IP in {correct_subnet}, did not reproduce the issue.")
