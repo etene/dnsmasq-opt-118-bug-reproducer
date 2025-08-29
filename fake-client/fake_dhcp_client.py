@@ -91,7 +91,7 @@ async def main():
         print(f"Sending a regular DISCOVER, expecting an IP in {correct_subnet}")
         first_offered_ip = await get_offer(sock=sock, subnet_selection=None)
         if first_offered_ip not in correct_subnet:
-            print("The offered IP is not in the expected subnet ! Please use a freshly started dnsmasq.")
+            print("The offered IP is not in the expected subnet! Please use a freshly started dnsmasq.")
             sys.exit(1)
 
         # Pretend to be another client (the client_id is also randomized)
@@ -114,7 +114,7 @@ async def main():
         else:
             # since we change mac address & client identifier we're not supposed to get the same IP
             assert second_offered_ip != third_offered_ip
-            print(f"dnsmasq offered us an IP outside of {correct_subnet} ! The issue has been reproduced.")
+            print(f"dnsmasq offered us an IP outside of {correct_subnet}! The issue has been reproduced.")
             sys.exit(0)
 
 if __name__ == "__main__":

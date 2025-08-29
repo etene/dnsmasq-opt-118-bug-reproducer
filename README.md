@@ -22,7 +22,7 @@ When these conditions are met, dnsmasq will start handing out IPs on `10.191.95.
 ## Mitigation
 
 - The best way: declare an explicit netmask when configuring ranges (see [dnsmasq's maintainer email on the subject](https://lists.thekelleys.org.uk/pipermail/dnsmasq-discuss/2025q3/018292.html))
-- Ignore requests with option 118 (who uses that anyway ?), like so:
+- Ignore requests with option 118 (who uses that anyway?), using the following options:
   ```
   dhcp-match=set:rfc3011,118
   dhcp-ignore=tag:rfc3011
@@ -133,7 +133,7 @@ dnsmasq  | Aug 29 02:55:19 dnsmasq-dhcp[8]: 2672040015 sent size:  4 option:  3 
 dnsmasq  | Aug 29 02:55:19 dnsmasq-dhcp[8]: 2672040015 sent size:  4 option:  6 dns-server  10.188.0.1
 client   | <- OFFER from 02:42:c0:a8:60:02/10.188.0.1:67 (xid 0x9f44184f)
 client   | Got 10.191.95.166
-client   | dnsmasq offered us an IP outside of 10.188.0.0/16 ! The issue has been reproduced.
+client   | dnsmasq offered us an IP outside of 10.188.0.0/16! The issue has been reproduced.
 client   | 6 packets captured
 client   | 6 packets received by filter
 client   | 0 packets dropped by kernel
