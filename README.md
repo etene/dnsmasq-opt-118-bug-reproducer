@@ -250,9 +250,7 @@ Here is what the script does:
 - Send a second `DISCOVER` with option 118 set to `10.0.0.0`, and check we get an offer for an address on another subnet.
   This request is supposed to trigger the issue.
 - Randomize the MAC again;
-
 - Send a third `DISCOVER` without option 118, and check whether the issue has been triggered (i.e. whether we've been offered an IP outside of `10.188.0.0/16`)
-
 
 Assuming the correct pyroute2 version is installed, here's how to use it:
 
