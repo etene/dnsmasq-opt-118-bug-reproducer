@@ -70,10 +70,10 @@ dnsmasq  | Aug 29 02:55:05 dnsmasq[8]: cleared cache
 client   | Sending a regular DISCOVER, expecting an IP in 10.188.0.0/16
 client   | -> DISCOVER to ff:ff:ff:ff:ff:ff/255.255.255.255:67 (xid 0x8e9ee032)
 dnsmasq  | Aug 29 02:55:07 dnsmasq-dhcp[8]: 2392776754 available DHCP range: 10.188.1.1 -- 10.188.255.254
-dnsmasq  | Aug 29 02:55:10 dnsmasq-dhcp[8]: 2392776754 DHCPDISCOVER(eth0.211) 02:42:c0:a8:60:03 
+dnsmasq  | Aug 29 02:55:10 dnsmasq-dhcp[8]: 2392776754 DHCPDISCOVER(eth0.211) 02:42:c0:a8:60:03
 dnsmasq  | Aug 29 02:55:10 dnsmasq-dhcp[8]: 2392776754 tags: eth0.211
-dnsmasq  | Aug 29 02:55:10 dnsmasq-dhcp[8]: 2392776754 DHCPOFFER(eth0.211) 10.188.80.32 02:42:c0:a8:60:03 
-dnsmasq  | Aug 29 02:55:10 dnsmasq-dhcp[8]: 2392776754 requested options: 1:netmask, 3:router, 6:dns-server, 15:domain-name, 
+dnsmasq  | Aug 29 02:55:10 dnsmasq-dhcp[8]: 2392776754 DHCPOFFER(eth0.211) 10.188.80.32 02:42:c0:a8:60:03
+dnsmasq  | Aug 29 02:55:10 dnsmasq-dhcp[8]: 2392776754 requested options: 1:netmask, 3:router, 6:dns-server, 15:domain-name,
 dnsmasq  | Aug 29 02:55:10 dnsmasq-dhcp[8]: 2392776754 requested options: 51:lease-time, 58:T1, 59:T2
 dnsmasq  | Aug 29 02:55:10 dnsmasq-dhcp[8]: 2392776754 next server: 10.188.0.1
 dnsmasq  | Aug 29 02:55:10 dnsmasq-dhcp[8]: 2392776754 broadcast response
@@ -92,10 +92,10 @@ client   | Changing MAC for eth0.211 to 02:cd:ef:3f:17:3d
 client   | Sending a DISCOVER with option 118 (subnet selection) set to 10.0.0.0, expecting an IP outside of 10.188.0.0/16
 client   | -> DISCOVER to ff:ff:ff:ff:ff:ff/255.255.255.255:67 (xid 0x8522b2d4)
 dnsmasq  | Aug 29 02:55:12 dnsmasq-dhcp[8]: 2233643732 available DHCP range: 10.191.95.2 -- 10.191.95.254
-dnsmasq  | Aug 29 02:55:15 dnsmasq-dhcp[8]: 2233643732 DHCPDISCOVER(eth0.211) 02:cd:ef:3f:17:3d 
+dnsmasq  | Aug 29 02:55:15 dnsmasq-dhcp[8]: 2233643732 DHCPDISCOVER(eth0.211) 02:cd:ef:3f:17:3d
 dnsmasq  | Aug 29 02:55:15 dnsmasq-dhcp[8]: 2233643732 tags: eth0.2395, eth0.211
-dnsmasq  | Aug 29 02:55:15 dnsmasq-dhcp[8]: 2233643732 DHCPOFFER(eth0.211) 10.191.95.189 02:cd:ef:3f:17:3d 
-dnsmasq  | Aug 29 02:55:15 dnsmasq-dhcp[8]: 2233643732 requested options: 1:netmask, 3:router, 6:dns-server, 15:domain-name, 
+dnsmasq  | Aug 29 02:55:15 dnsmasq-dhcp[8]: 2233643732 DHCPOFFER(eth0.211) 10.191.95.189 02:cd:ef:3f:17:3d
+dnsmasq  | Aug 29 02:55:15 dnsmasq-dhcp[8]: 2233643732 requested options: 1:netmask, 3:router, 6:dns-server, 15:domain-name,
 dnsmasq  | Aug 29 02:55:15 dnsmasq-dhcp[8]: 2233643732 requested options: 51:lease-time, 58:T1, 59:T2
 dnsmasq  | Aug 29 02:55:15 dnsmasq-dhcp[8]: 2233643732 next server: 10.188.0.1
 dnsmasq  | Aug 29 02:55:15 dnsmasq-dhcp[8]: 2233643732 broadcast response
@@ -115,10 +115,10 @@ client   | Sending a regular DISCOVER again to check dnsmasq internal state's ha
 client   | -> DISCOVER to ff:ff:ff:ff:ff:ff/255.255.255.255:67 (xid 0x9f44184f)
 dnsmasq  | Aug 29 02:55:16 dnsmasq-dhcp[8]: 2672040015 available DHCP range: 10.191.95.2 -- 10.191.95.254
 dnsmasq  | Aug 29 02:55:16 dnsmasq-dhcp[8]: 2672040015 available DHCP range: 10.188.1.1 -- 10.188.255.254
-dnsmasq  | Aug 29 02:55:19 dnsmasq-dhcp[8]: 2672040015 DHCPDISCOVER(eth0.211) 02:8b:3c:12:da:30 
+dnsmasq  | Aug 29 02:55:19 dnsmasq-dhcp[8]: 2672040015 DHCPDISCOVER(eth0.211) 02:8b:3c:12:da:30
 dnsmasq  | Aug 29 02:55:19 dnsmasq-dhcp[8]: 2672040015 tags: eth0.2395, eth0.211
-dnsmasq  | Aug 29 02:55:19 dnsmasq-dhcp[8]: 2672040015 DHCPOFFER(eth0.211) 10.191.95.166 02:8b:3c:12:da:30 
-dnsmasq  | Aug 29 02:55:19 dnsmasq-dhcp[8]: 2672040015 requested options: 1:netmask, 3:router, 6:dns-server, 15:domain-name, 
+dnsmasq  | Aug 29 02:55:19 dnsmasq-dhcp[8]: 2672040015 DHCPOFFER(eth0.211) 10.191.95.166 02:8b:3c:12:da:30
+dnsmasq  | Aug 29 02:55:19 dnsmasq-dhcp[8]: 2672040015 requested options: 1:netmask, 3:router, 6:dns-server, 15:domain-name,
 dnsmasq  | Aug 29 02:55:19 dnsmasq-dhcp[8]: 2672040015 requested options: 51:lease-time, 58:T1, 59:T2
 dnsmasq  | Aug 29 02:55:19 dnsmasq-dhcp[8]: 2672040015 next server: 10.188.0.1
 dnsmasq  | Aug 29 02:55:19 dnsmasq-dhcp[8]: 2672040015 broadcast response
@@ -157,7 +157,7 @@ Here's what it looks like:
           Vendor-rfc1048 Extensions
             Magic Cookie 0x63825363
             DHCP-Message (53), length 1: Discover
-            Parameter-Request (55), length 7: 
+            Parameter-Request (55), length 7:
               Subnet-Mask (1), Default-Gateway (3), Domain-Name-Server (6), Domain-Name (15)
               Lease-Time (51), RN (58), RB (59)
             Client-ID (61), length 9: "6c591b5d"
@@ -183,7 +183,7 @@ Here's what it looks like:
           Vendor-rfc1048 Extensions
             Magic Cookie 0x63825363
             DHCP-Message (53), length 1: Discover
-            Parameter-Request (55), length 7: 
+            Parameter-Request (55), length 7:
               Subnet-Mask (1), Default-Gateway (3), Domain-Name-Server (6), Domain-Name (15)
               Lease-Time (51), RN (58), RB (59)
             SUBNET (118), length 4: 10.0.0.0
@@ -210,7 +210,7 @@ Here's what it looks like:
           Vendor-rfc1048 Extensions
             Magic Cookie 0x63825363
             DHCP-Message (53), length 1: Discover
-            Parameter-Request (55), length 7: 
+            Parameter-Request (55), length 7:
               Subnet-Mask (1), Default-Gateway (3), Domain-Name-Server (6), Domain-Name (15)
               Lease-Time (51), RN (58), RB (59)
             Client-ID (61), length 9: "92d32bb9"
