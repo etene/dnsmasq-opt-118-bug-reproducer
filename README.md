@@ -234,7 +234,7 @@ Here's what it looks like:
 
 ## Standalone reproducer script
 
-The [`fake-client/fake_dhcp_client.py`](./fake-client/fake_dhcp_client.py`) script could also be used to reproduce the issue with another dnsmasq server.
+The [`fake-client/fake_dhcp_client.py`](./fake-client/fake_dhcp_client.py) script could also be used to reproduce the issue with another dnsmasq server.
 
 It needs support for the subnet selection DHCP option in pyroute2, or it won't work.
 The needed code has not yet been released, but it has been merged, so you can pull from the merge commit:
