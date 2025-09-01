@@ -1,7 +1,13 @@
-#!/bin/sh -e
+#!/bin/bash -e
 
-echo "Cleaning up"
-docker compose down --remove-orphans
+function cleanup {
+    echo "Cleaning up"
+    docker compose down --remove-orphans
+}
+
+trap cleanup EXIT
+
+cleanup
 echo "Building & starting containers"
 docker compose up --build -d
 echo "Tailing logs"

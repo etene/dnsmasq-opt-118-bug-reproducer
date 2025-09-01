@@ -44,7 +44,9 @@ All the traffic between containers is happening on vlan 211.
 
 You can run the [`reproduce_issue.sh`](./reproduce_issue.sh) script, it starts all the containers, tries to reproduces the issue, and writes all logs to `all_containers.log`.
 
-The client exits when it has reproduced the issue (or failed to do it), but the server keeps running; you can stop it using docker compose as usual.
+The client exits when it has reproduced the issue (or failed to do it), but the server keeps running, should you want to inspect it.
+
+When exiting the script (i.e. through Ctrl-C), the docker compose environnment is stopped and cleaned up.
 
 #### Log output
 
